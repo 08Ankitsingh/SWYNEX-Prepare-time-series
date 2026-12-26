@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 records accepted and sorted by SKU and date,160 records accepted; sorting verified,PASS,Normal input test; 160 rows and sorted output
+T02,Missing or empty input,Empty dataset should be rejected,Rejected: Dataset is empty,PASS,Empty DataFrame test
+T03,Constraint violation,Promotion must contain only 0 or 1,Rejected: Invalid promotion value,PASS,Invalid promotion value test
